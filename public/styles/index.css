@@ -1,0 +1,110 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.container h1 {
+    font-size: 50px;
+    color: yellow;
+    text-shadow:
+        2px 2px 0 #000,
+        -2px 2px 0 #000,
+        2px -2px 0 #000,
+        -2px -2px 0 #000;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.final-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.cam-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.webcam {
+    border: 3px solid #0077b6;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    height: 400px;
+}
+
+button {
+    padding: 12px 24px;
+    margin-top: 24px;
+    background-color: yellow;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #ffeb3b;
+}
+
+#label-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: 350px;
+    min-height: 362px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    border: 2px dashed #0077b6;
+}
+
+#label-container img {
+    border: 3px solid #0077b6;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    max-width: 300px;
+    height: auto;
+    margin: 10px 0;
+}
+
+#label-container p {
+    color: yellow;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Placeholder quando não há imagem */
+#label-container:empty::before {
+    content: "Aperte Start e Faça uma pose da Classic.";
+    color: #888;
+    font-style: italic;
+    text-align: center;
+    padding: 10px;
+}
